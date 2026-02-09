@@ -1,0 +1,379 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+nav h1{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-weight: bold !important;
+    color: black;
+
+}
+
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    background: #f3f8f3;
+}
+
+nav ul li{
+    text-align: center;
+    align-items: center;
+    display: flex;
+}
+
+nav ul li .button_1 {
+    border: none;
+    width: 185px;
+    height: 52px;
+    border-radius: 30px;
+    background: #fdb0ab;
+    cursor: pointer;
+}
+
+main{
+    display: flex;
+}
+
+main .section_1 h1{
+    width: 574px;
+    height: 212px;
+    margin-top: 161px;
+    margin-left: 55px;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 70.4px;
+    letter-spacing: 0%;
+    color: #142a31;
+    
+}
+
+main .section_1 p{
+    width: 443px;
+    height: 49px;
+    margin-top: 35px;
+    margin-left: 55px;
+
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24.36px;
+    letter-spacing: 0%;
+    color: #142a31;
+    
+}
+
+main .section_1 .rasm_1{
+    width: 250px;
+    height: 47px;
+    margin-top: 35px;
+    margin-left: 55px;
+}
+
+main .section_1 .rasm_2{
+    width: 250px;
+    height: 47px;
+    margin-top: 27px;
+    margin-left: 55px;
+    margin-bottom: 40px;
+}
+
+main .section_1 .rasm_1, .rasm_2{
+    display: flex;
+}
+
+main .section_2{
+    margin-top: 68px;
+    margin-left: 406px;
+    width: 520px;
+    height: 640px;
+    background: #142a31;
+    border-radius: 45px;
+    padding-bottom: 10px;
+}
+
+main .section_2 img{
+    width: 363px;
+    height: 640px;
+    margin: 65px 75px;
+    padding-bottom: 75px;
+}
+
+
+.div_2{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 145px;
+    gap: 100px;
+}
+
+.div_2 .section_3 p{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 35px;
+}
+
+.div_2 .section_4 p{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 35px;
+}
+
+.div_2 .section_3 h3{
+    margin-top: 145px;
+    margin-left: 93px;
+    width: 406px;
+    height: 30px;
+
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #142a31;
+}
+
+.div_2 .section_4 h3{
+    margin-top: 136px;
+    margin-left: 190px;
+    width: 430px;
+    height: 60px;
+
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #142a31;
+}
+
+.div_2 .section_3 p img{
+    margin-top: 54px;
+    margin-left: 236px;
+    width: 48px;
+    height: 48px;
+}
+
+.div_2 .section_4 p img{
+    margin-top: 48px;
+    width: 48px;
+    height: 48px;
+}
+
+.div_2 .section_3 p span{
+    margin-top: 66px;
+    margin-left: 28px;
+    width: 45px;
+    height: 24px;
+
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #101828;
+}
+
+.div_2 .section_4 p span{
+    margin-top: 60px;
+    margin-left: 28px;
+    width: 146px;
+    height: 24px;
+
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #101828;
+}
+
+
+.third_div h1{
+    width: 654px;
+    height: 48px;
+    margin-top: 40px;
+    margin-left: 450px;
+
+
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    color: #142a31;
+
+}
+
+.third_div p{
+    width: 486px;
+    height: 25px;
+    margin-top: 31px;
+    margin-left: 530px;
+
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24.36px;
+    letter-spacing: 0%;
+    color: #142a31;
+}
+
+.third_div .first_section{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.third_div .first_section .first_img{
+    width: 320px;
+    height: 350px;
+    margin-top: 64px;
+    margin-left: 32px;
+    border-radius: 13px;
+
+}
+
+.third_div .first_section .second_img{
+    width: 320px;
+    height: 350px;
+    margin-top: 64px;
+    margin-left: 88px;
+    border-radius: 13px;
+}
+
+.third_div .first_section .third_img{
+    width: 320px;
+    height: 350px;
+    margin-top: 100px;
+    margin-left: 88px;
+    border-radius: 13px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 31px;
+}
+
+footer .first_article h1{
+    width: 275px;
+    height: 25px;
+    margin-top: 0;
+    margin-left: 55px;
+
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 24.96px;
+    letter-spacing: 0%;
+    color: #142a31;
+}
+
+
+footer .first_article p{
+    margin-top: 17px;
+    margin-left: 48px;
+    width: 289px;
+    height: 72px;
+
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #142a31;
+
+}
+
+footer .second_article h1{
+    margin-top: 0;
+    margin-left: 150px;
+    width: 241px;
+    height: 25px;
+
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 24.96px;
+    letter-spacing: 0%;
+    color: #142a31;
+}
+
+footer .second_article p{
+    margin-top: 17px;
+    margin-left: 106px;
+    width: 314px;
+    height: 72px;
+
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #142a31;
+}
+
+footer .third_article h1{
+    margin-left: 157px;
+    width: 260px;
+    height: 25px;
+
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 24.96px;
+    letter-spacing: 0%;
+    color: #142a31;
+}
+
+footer .third_article p{
+    margin-top: 17px;
+    margin-left: 160px;
+    width: 324px;
+    height: 72px;
+
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #142a31  ;
+}
+
+
+.main_div{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.main_div .section1 button{
+    margin-top: 206px;
+    margin-left: 40px;
+    width: 238px;
+    height: 24px;
+    border-radius: 5px;
+    color: #142a31;
+    background: #142a31;
+    border: none;
+}
+
+.main_div .section1  button p{
+    width: 182px;
+    height: 24px;
+
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #fdb0ab;
+}
